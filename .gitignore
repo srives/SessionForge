@@ -1,0 +1,38 @@
+# User-specific files
+*.lnk
+
+# Testing files
+test-*.ps1
+test-*.json
+scratch/
+temp/
+
+# Generated documentation
+docs/_build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Private planning files (double-underscore suffix = do not publish)
+*__.md
+
+# Backup files
+*.backup
+*.bak
+settings.json.backup.*
+/.vs
+/.claude
+/nul

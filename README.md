@@ -1,20 +1,20 @@
-# SessionForge (sf) v4.1.0
+# SessionForge (sf) v5.0.0
 
-A unified visual session manager for Claude Code CLI, OpenAI Codex CLI, and GitHub Copilot CLI with fork/continue workflows and background watermarks.
+A unified visual session manager for Claude Code CLI, OpenAI Codex CLI, GitHub Copilot CLI, and OpenCode CLI with fork/continue workflows and background watermarks.
 
 | Platform | Status | Terminal Support | CLI Support |
 |----------|--------|------------------|-------------|
-| **Windows** | ✅ Stable | Windows Terminal | Claude Code, Codex, Copilot |
-| **Linux** | 🚧 In Progress | Kitty, Konsole, WSL | Claude Code, Codex, Copilot |
+| **Windows** | ✅ Stable | Windows Terminal | Claude Code, Codex, Copilot, OpenCode |
+| **Linux** | 🚧 In Progress | Kitty, Konsole, WSL | Claude Code, Codex, Copilot, OpenCode |
 
 ---
 
 ## Windows Version
-A unified session manager for Claude Code, Codex, and Copilot CLI on Windows Terminal.
+A unified session manager for Claude Code, Codex, Copilot, and OpenCode CLI on Windows Terminal.
 Download **[SessionForge.exe](https://github.com/srives/SessionForge/releases)**
 
-> **Unified session management for Claude Code, Codex, and Copilot CLI**
-> Never lose track of your conversations. See all Claude, Codex, and Copilot sessions in one menu, fork with confidence, track your costs.
+> **Unified session management for Claude Code, Codex, Copilot, and OpenCode CLI**
+> Never lose track of your conversations. See all Claude, Codex, Copilot, and OpenCode sessions in one menu, fork with confidence, track your costs.
 
 
 ![Main Menu](docs/MainMenu.png)
@@ -23,18 +23,18 @@ Download **[SessionForge.exe](https://github.com/srives/SessionForge/releases)**
 
 ## 🎯 The Problem
 
-Working with multiple Claude Code, Codex, and Copilot sessions across different projects? Can't remember which terminal is which? No visual way to track your conversations? Wondering how much you're spending on API calls across all three CLIs?
+Working with multiple Claude Code, Codex, Copilot, and OpenCode sessions across different projects? Can't remember which terminal is which? No visual way to track your conversations? Wondering how much you're spending on API calls across all four CLIs?
 
 ## ✨ The Solution
 
 **SessionForge** gives you a unified dashboard for all your AI coding sessions:
-- 🔀 **Unified multi-CLI dashboard** -- see all Claude, Codex, and Copilot sessions in one menu
+- 🔀 **Unified multi-CLI dashboard** -- see all Claude, Codex, Copilot, and OpenCode sessions in one menu
 - 📋 See all sessions at a glance with sortable columns and color-coded Src column
 - 🍴 Fork conversations with custom Windows Terminal backgrounds
-- 💰 Track costs per session with detailed analytics (all three CLIs)
+- 💰 Track costs per session with detailed analytics (all four CLIs)
 - 🌿 Git branch awareness in every session
 - ⚡ Lightning-fast arrow-key navigation
-- 🎨 Custom backgrounds showing session context (works for Claude, Codex, and Copilot)
+- 🎨 Custom backgrounds showing session context (works for Claude, Codex, Copilot, and OpenCode)
 
 ![Session with Watermark](docs/screenshot_watermark.png)
 *Each forked session gets a unique background: session name, parent, git branch, and model*
@@ -71,20 +71,21 @@ $Shortcut.Save()
 - Claude Code CLI
 - OpenAI Codex CLI (optional -- for unified Codex session management)
 - GitHub Copilot CLI (optional -- for unified Copilot session management)
-- Python (optional -- required on Windows for Codex SQLite reading)
+- OpenCode CLI (optional -- for unified OpenCode session management)
+- Python (optional -- required on Windows for Codex and OpenCode SQLite reading)
 
 ---
 
 ## 💡 Key Features
 
 ### Session Management
-- **All Sessions Visible** - Scans your entire drive for Claude, Codex, and Copilot sessions
+- **All Sessions Visible** - Scans your entire drive for Claude, Codex, Copilot, and OpenCode sessions
 - **Fork with Context** - Branch conversations with custom Windows Terminal profiles
 - **Archive & Notes** - Tag sessions with notes, archive old conversations
 - **Rename Anytime** - Rename sessions and update all references automatically
 
 ### Visual Intelligence
-- **Custom Backgrounds** - Each Claude, Codex, or Copilot fork gets a unique background showing:
+- **Custom Backgrounds** - Each Claude, Codex, Copilot, or OpenCode fork gets a unique background showing:
   - Session name
   - Parent session (if forked)
   - Git branch
@@ -105,7 +106,7 @@ $Shortcut.Save()
 - **Dynamic Columns** - Customize which columns appear (11 configurable columns)
 - **Pagination** - Handle hundreds of sessions with screen-aware pagination
 - **Universal Defaults** - Press Enter for default action in any menu
-- **Silent Validation** - 372 automated tests protect against bugs (results copyable to clipboard)
+- **Silent Validation** - 382 automated tests protect against bugs (results copyable to clipboard)
 
 ---
 
@@ -113,7 +114,7 @@ $Shortcut.Save()
 
 ### Launch & Navigate
 ```
-Launch → See all Claude, Codex, and Copilot sessions → Use ↑↓ to navigate → Press Enter
+Launch → See all Claude, Codex, Copilot, and OpenCode sessions → Use ↑↓ to navigate → Press Enter
 ```
 
 ---
@@ -131,7 +132,7 @@ Press **P** to scan for sessions whose conversation files no longer exist on dis
 Press **$** to toggle the cost column on/off. Hiding costs skips all .jsonl parsing for instant load. When ON, costs and token totals are calculated with a progress bar, cached, and displayed per platform in the header (e.g., `Cost: $1,485.63, Tokens: 2.7B`).
 
 ### Validation System
-Built-in self-protection with 372 automated tests (copy results to clipboard)
+Built-in self-protection with 382 automated tests (copy results to clipboard)
 
 ---
 
@@ -177,13 +178,13 @@ Each Windows Terminal profile gets a **custom background watermark** showing:
 
 ### Professional Quality
 - **Enterprise-grade UX** - Arrow navigation, silent input handling, universal defaults
-- **372 Automated Tests** - Self-validating code protects against regressions (results copyable to clipboard)
+- **382 Automated Tests** - Self-validating code protects against regressions (results copyable to clipboard)
 - **Comprehensive Error Handling** - Graceful recovery from failures
 - **Performance Optimized** - Caching, pagination, instant response; co$t menu ($) toggles cost column for instant load when off
 
 ### Unique Features
-- **Only unified session manager for Claude Code, Codex, and Copilot** -- one menu for all your AI coding sessions
-- **Cost tracking** per session (know exactly what each conversation costs, all three CLIs)
+- **Only unified session manager for Claude Code, Codex, Copilot, and OpenCode** -- one menu for all your AI coding sessions
+- **Cost tracking** per session (know exactly what each conversation costs, all four CLIs)
 - **Visual fork tracking** with custom watermark backgrounds
 - **Windows Terminal deep integration** (profiles, backgrounds, management)
 - **Git branch awareness** in every session
